@@ -1,1 +1,1 @@
-export { default } from '../screens/Financeiro';
+export { default } from '../views/screens/Financeiro';

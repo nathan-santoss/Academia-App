@@ -1,1 +1,1 @@
-export { default } from '../screens/Notificacoes';
+export { default } from '../views/screens/Notificacoes';

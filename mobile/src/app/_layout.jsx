@@ -5,11 +5,11 @@
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { View } from 'react-native';
-import { cores, estilos } from '../theme/tema';
-import { PreferenciasProvider } from '../contexts/PreferenciasContext';
-import { AcessoProvider, useAcesso } from '../contexts/AcessoContext';
-import { configurarNotificacoes } from '../services/notificacao-servico';
-import Aviso from '../components/Aviso';
+import { cores, estilos } from '../views/theme/tema';
+import { PreferenciasProvider } from '../controllers/contexts/PreferenciasContext';
+import { AcessoProvider, useAcesso } from '../controllers/contexts/AcessoContext';
+import { configurarNotificacoes } from '../models/services/notificacao-servico';
+import Aviso from '../views/components/Aviso';
 
 // Preparo os avisos locais sem pedir permissão durante a abertura do aplicativo.
 configurarNotificacoes();

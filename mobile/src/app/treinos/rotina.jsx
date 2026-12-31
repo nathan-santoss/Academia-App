@@ -1,1 +1,1 @@
-export { default } from '../../screens/RotinaPessoal';
+export { default } from '../../views/screens/RotinaPessoal';

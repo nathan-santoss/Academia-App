@@ -4,4 +4,4 @@
 
 // Disponibilizo esta tela pela rota do Expo Router; a implementação fica no arquivo indicado para separar navegação e
 // conteúdo.
-export { default } from '../../screens/Treinos';
+export { default } from '../../views/screens/Treinos';

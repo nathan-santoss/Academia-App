@@ -1,1 +1,1 @@
-export { default } from '../../screens/DetalhesAluno';
+export { default } from '../../views/screens/DetalhesAluno';

@@ -3,7 +3,7 @@
 // arquivo dessa pasta aponta para a tela correspondente, enquanto os formulários abrem no Stack.
 
 import { Tabs } from 'expo-router/js-tabs';
-import { cores } from '../../theme/tema';
+import { cores } from '../../views/theme/tema';
 
 // Organizo as três abas do rodapé e seus estilos; os formulários continuam no Stack do layout principal.
 export default function MenuInferior() {

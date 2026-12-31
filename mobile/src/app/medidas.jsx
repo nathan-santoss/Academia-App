@@ -1,1 +1,1 @@
-export { default } from '../screens/Medidas';
+export { default } from '../views/screens/Medidas';

@@ -1,1 +1,1 @@
-export { default } from '../../screens/CorrigirTreino';
+export { default } from '../../views/screens/CorrigirTreino';

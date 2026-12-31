@@ -1,13 +1,13 @@
 import { test } from 'node:test';
-import { posicionarItem } from '../../mobile/src/utils/organizar-rotina.js';
-import { prepararConteudo } from '../../mobile/src/utils/validar-rotina.js';
-import { rotuloOpcao } from '../../mobile/src/utils/opcoes-formulario.js';
-import { dataDia, inicioPeriodo, hojeAcademia } from '../../mobile/src/utils/apresentar-dados.js';
+import { posicionarItem } from '../../mobile/src/models/utils/organizar-rotina.js';
+import { prepararConteudo } from '../../mobile/src/models/utils/validar-rotina.js';
+import { rotuloOpcao } from '../../mobile/src/models/utils/opcoes-formulario.js';
+import { dataDia, inicioPeriodo, hojeAcademia } from '../../mobile/src/models/utils/apresentar-dados.js';
 import assert from 'node:assert/strict';
 import { calcularPeriodo, estadoAssinatura, exigirDia } from '../src/utils/validar-financeiro.js';
 import { validarRotina } from '../src/utils/validar-rotina.js';
 import { validarSeries, obterEstadoTreino } from '../src/utils/validar-treino.js';
-import { interpretarResposta, normalizarEndereco } from '../../mobile/src/utils/resposta-api.js';
+import { interpretarResposta, normalizarEndereco } from '../../mobile/src/models/utils/resposta-api.js';
 import { resumirOperacao } from '../src/utils/resumir-operacao.js';
 
 function rotinaDeFormulario() {

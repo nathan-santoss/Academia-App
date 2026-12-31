@@ -1,1 +1,1 @@
-export { default } from '../../screens/ExecutarTreino';
+export { default } from '../../views/screens/ExecutarTreino';

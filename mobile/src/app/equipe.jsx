@@ -1,1 +1,1 @@
-export { default } from '../screens/Equipe';
+export { default } from '../views/screens/Equipe';

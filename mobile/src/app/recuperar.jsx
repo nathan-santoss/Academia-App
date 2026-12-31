@@ -1,1 +1,1 @@
-export { default } from '../screens/RecuperarSenha';
+export { default } from '../views/screens/RecuperarSenha';

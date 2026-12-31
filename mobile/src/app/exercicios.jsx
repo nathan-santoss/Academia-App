@@ -1,1 +1,1 @@
-export { default } from '../screens/CatalogoExercicios';
+export { default } from '../views/screens/CatalogoExercicios';

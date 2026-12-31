@@ -1,1 +1,1 @@
-export { default } from '../screens/Funcionarios';
+export { default } from '../views/screens/Funcionarios';
