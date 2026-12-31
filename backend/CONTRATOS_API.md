@@ -175,7 +175,7 @@ No backend, use variáveis do ambiente de execução, seguindo .env.example. Nen
 
 npm start prepara as tabelas com sync sem force/alter. Não altera destrutivamente schemas antigos. Antes de um deploy real, confira o schema existente e as condições descritas em ../REVISAO_BACKEND.md.
 
-No mobile, EXPO_PUBLIC_API_URL deve ser o domínio público da API ou terminar em /api/v1. Login e cadastros existentes foram preservados. As telas integradas, verificações e limites estão descritos em [IMPLEMENTACAO_FRONTEND.md](../IMPLEMENTACAO_FRONTEND.md).
+No mobile, EXPO_PUBLIC_API_URL deve ser o domínio público da API ou terminar em /api/v1. Login e cadastros existentes foram preservados. As telas integradas, verificações e limites estão descritos em [IMPLEMENTACAO_FRONTEND.md](../docs/IMPLEMENTACAO_FRONTEND.md).
 
 ## Testes locais
 

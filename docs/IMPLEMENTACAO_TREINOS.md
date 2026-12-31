@@ -1,4 +1,4 @@
-> Continuidade em 20/10/2026: [revisão do backend](REVISAO_BACKEND.md) e [contratos da API](backend/CONTRATOS_API.md).
+> Continuidade em 20/10/2026: [revisão do backend](REVISAO_BACKEND.md) e [contratos da API](../backend/CONTRATOS_API.md).
 
 # Implementação do fluxo de treino
 
